@@ -2,14 +2,12 @@
 <GameInfo>
 	<RuleSets>
 		<Row>
-			<RuleSetType>RULESET_SCENARIO_PERSIA</RuleSetType>
+			<RuleSetType>RULESET_MC6_SCENARIO_PERSIA</RuleSetType>
 			<Name>LOC_MC6_PERSIA_SCENARIO_NAME</Name>
 			<Description>LOC_PERSIA_SCENARIO_TOOLTIP</Description>
 			<LongDescription>LOC_PERSIA_SCENARIO_DESCRIPTION</LongDescription>
-			<!-- Rise and Fall needed for Georgia -->
-			<GameCore>Expansion1</GameCore>
-			<!-- <VictoryDomain>SumeriaScenario_Victories</VictoryDomain>
-			<ScenarioSetupPortrait>SumeriaScenario_Browser_FG</ScenarioSetupPortrait>
+			<!-- <VictoryDomain>PersiaScenario_Victories</VictoryDomain>
+			<ScenarioSetupPortrait>PersiaScenario_Browser_FG</ScenarioSetupPortrait>
 			<ScenarioSetupPortraitBackground>LEADER_PERSIA_BACKGROUND</ScenarioSetupPortraitBackground> -->
 			<IsScenario>1</IsScenario>
 			<SupportsMultiPlayer>0</SupportsMultiPlayer>
@@ -75,19 +73,19 @@
 		<Row>
 			<Domain>PersiaScenario_Players</Domain>
 			<CivilizationType>CIVILIZATION_EGYPT</CivilizationType>
-			<LeaderType>LEADER_CLEOPATRA</LeaderType>
+			<LeaderType>LEADER_RAMSES</LeaderType>
 			<CivilizationName>LOC_CIVILIZATION_EGYPT_NAME</CivilizationName>
 			<CivilizationIcon>ICON_CIVILIZATION_EGYPT</CivilizationIcon>
 			<LeaderName>LOC_MC6_LEADER_AMASIS_NAME</LeaderName>
-			<LeaderIcon>ICON_LEADER_CLEOPATRA</LeaderIcon>
+			<LeaderIcon>ICON_LEADER_RAMSES</LeaderIcon>
 			<CivilizationAbilityName>LOC_TRAIT_CIVILIZATION_ITERU_NAME</CivilizationAbilityName>
 			<CivilizationAbilityDescription>LOC_TRAIT_CIVILIZATION_ITERU_DESCRIPTION</CivilizationAbilityDescription>
 			<CivilizationAbilityIcon>ICON_CIVILIZATION_EGYPT</CivilizationAbilityIcon>
-			<LeaderAbilityName>LOC_TRAIT_LEADER_MEDITERRANEAN_NAME</LeaderAbilityName>
-			<LeaderAbilityDescription>LOC_TRAIT_LEADER_MEDITERRANEAN_DESCRIPTION</LeaderAbilityDescription>
-			<LeaderAbilityIcon>LEADER_CLEOPATRA</LeaderAbilityIcon>
-			<Portrait>LEADER_CLEOPATRA_NEUTRAL</Portrait>
-			<PortraitBackground>LEADER_CLEOPATRA_BACKGROUND</PortraitBackground>
+			<LeaderAbilityName>LOC_TRAIT_LEADER_RAMSES_NAME</LeaderAbilityName>
+			<LeaderAbilityDescription>LOC_TRAIT_LEADER_RAMSES_DESCRIPTION</LeaderAbilityDescription>
+			<LeaderAbilityIcon>LEADER_RAMSES</LeaderAbilityIcon>
+			<Portrait>LEADER_RAMSES_NEUTRAL</Portrait>
+			<PortraitBackground>LEADER_RAMSES_BACKGROUND</PortraitBackground>
 		</Row>
 		<Row>
 			<Domain>PersiaScenario_Players</Domain>
@@ -125,36 +123,42 @@
 		</Row>
 	</Players>
 	<RulesetDomainOverrides>
-		<Row Ruleset="RULESET_SCENARIO_PERSIA" ParameterId="PlayerLeader" Domain="PersiaScenario_Players"/>
-		<Row Ruleset="RULESET_SCENARIO_PERSIA" ParameterId="Map" Domain="SumeriaScenario_Maps"/>
+		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" ParameterId="PlayerLeader" Domain="PersiaScenario_Players"/>
+		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" ParameterId="Map" Domain="PersiaScenario_Maps"/>
 	</RulesetDomainOverrides>
 	<RulesetSupportedValues>
-		<Row Ruleset="RULESET_SCENARIO_PERSIA" Domain="StandardEras" Value="ERA_ANCIENT"/>
-		<Row Ruleset="RULESET_SCENARIO_PERSIA" Domain="StandardGameSpeeds" Value="GAMESPEED_QUICK"/>
-		<Row Ruleset="RULESET_SCENARIO_PERSIA" Domain="StandardGameSpeeds" Value="GAMESPEED_ONLINE"/>
-		<Row Ruleset="RULESET_SCENARIO_PERSIA" Domain="StandardMapSizes" Value="MAPSIZE_TINY"/>
+		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" Domain="StandardEras" Value="ERA_ANCIENT"/>
+		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" Domain="StandardGameSpeeds" Value="GAMESPEED_QUICK"/>
+		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" Domain="StandardGameSpeeds" Value="GAMESPEED_ONLINE"/>
+		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" Domain="StandardMapSizes" Value="MAPSIZE_TINY"/>
 	</RulesetSupportedValues>
 	<DomainValues>
 		<Row Domain="PersiaScenario_Players" Value="RANDOM" Name="LOC_RANDOM_LEADER" Description="LOC_RANDOM_LEADER" SortIndex="1"/>
 	</DomainValues>
 	<Parameters>
-		<Row Key1="Ruleset" Key2="RULESET_SCENARIO_PERSIA" ParameterId="MiniCivVI_AutomateImprovements" Name="LOC_MC6_AUTO_IMPROVEMENTS" Description="LOC_MC6_AUTO_IMPROVEMENTS_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_AUTO_IMPROVEMENTS" GroupId="AdvancedOptions" SortIndex="9210" />
-		<Row Key1="Ruleset" Key2="RULESET_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoAmenities" Name="LOC_MC6_NO_AMENITIES" Description="LOC_MC6_NO_AMENITIES_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_AMENITIES" GroupId="AdvancedOptions" SortIndex="9210" />
-		<Row Key1="Ruleset" Key2="RULESET_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoBuilders" Name="LOC_MC6_NO_BUILDERS" Description="LOC_MC6_NO_BUILDERS_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_BUILDERS" GroupId="AdvancedOptions" SortIndex="9210" />
-		<Row Key1="Ruleset" Key2="RULESET_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoEspionage" Name="LOC_MC6_NO_ESPIONAGE" Description="LOC_MC6_NO_ESPIONAGE_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_ESPIONAGE" GroupId="AdvancedOptions" SortIndex="9210" />
-		<Row Key1="Ruleset" Key2="RULESET_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoGreatPeople" Name="LOC_MC6_NO_GREAT_PEOPLE" Description="LOC_MC6_NO_GREAT_PEOPLE_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_GREAT_PEOPLE" GroupId="AdvancedOptions" SortIndex="9210" />
-		<Row Key1="Ruleset" Key2="RULESET_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoPolicies" Name="LOC_MC6_NO_POLICIES" Description="LOC_MC6_NO_POLICIES_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_POLICIES" GroupId="AdvancedOptions" SortIndex="9210" />
-		<Row Key1="Ruleset" Key2="RULESET_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoReligion" Name="LOC_MC6_NO_RELIGION" Description="LOC_MC6_NO_RELIGION_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_RELIGION" GroupId="AdvancedOptions" SortIndex="9210" />
-		<Row Key1="Ruleset" Key2="RULESET_SCENARIO_PERSIA" ParameterId="MiniCivVI_RemoveDistricts" Name="LOC_MC6_REMOVE_DISTRICTS" Description="LOC_MC6_REMOVE_DISTRICTS_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_REMOVE_DISTRICTS" GroupId="AdvancedOptions" SortIndex="9210" />
-		<Row Key1="Ruleset" Key2="RULESET_SCENARIO_PERSIA" ParameterId="MiniCivVi_NoMilitary" Name="LOC_MC6_NO_MILITARY" Description="LOC_MC6_NO_MILITARY_DESCRIPTION" Domain="bool" DefaultValue="0" ConfigurationGroup="Game" ConfigurationId="MC6_NO_MILITARY" GroupId="AdvancedOptions" SortIndex="9310" />
+		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_AutomateImprovements" Name="LOC_MC6_AUTO_IMPROVEMENTS" Description="LOC_MC6_AUTO_IMPROVEMENTS_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_AUTO_IMPROVEMENTS" GroupId="AdvancedOptions" SortIndex="9210" />
+		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoAmenities" Name="LOC_MC6_NO_AMENITIES" Description="LOC_MC6_NO_AMENITIES_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_AMENITIES" GroupId="AdvancedOptions" SortIndex="9210" />
+		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoBuilders" Name="LOC_MC6_NO_BUILDERS" Description="LOC_MC6_NO_BUILDERS_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_BUILDERS" GroupId="AdvancedOptions" SortIndex="9210" />
+		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoEspionage" Name="LOC_MC6_NO_ESPIONAGE" Description="LOC_MC6_NO_ESPIONAGE_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_ESPIONAGE" GroupId="AdvancedOptions" SortIndex="9210" />
+		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoGreatPeople" Name="LOC_MC6_NO_GREAT_PEOPLE" Description="LOC_MC6_NO_GREAT_PEOPLE_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_GREAT_PEOPLE" GroupId="AdvancedOptions" SortIndex="9210" />
+		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoPolicies" Name="LOC_MC6_NO_POLICIES" Description="LOC_MC6_NO_POLICIES_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_POLICIES" GroupId="AdvancedOptions" SortIndex="9210" />
+		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoReligion" Name="LOC_MC6_NO_RELIGION" Description="LOC_MC6_NO_RELIGION_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_RELIGION" GroupId="AdvancedOptions" SortIndex="9210" />
+		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_RemoveDistricts" Name="LOC_MC6_REMOVE_DISTRICTS" Description="LOC_MC6_REMOVE_DISTRICTS_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_REMOVE_DISTRICTS" GroupId="AdvancedOptions" SortIndex="9210" />
+		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVi_NoMilitary" Name="LOC_MC6_NO_MILITARY" Description="LOC_MC6_NO_MILITARY_DESCRIPTION" Domain="bool" DefaultValue="0" ConfigurationGroup="Game" ConfigurationId="MC6_NO_MILITARY" GroupId="AdvancedOptions" SortIndex="9310" />
 	</Parameters>
 	<ParameterDependencies>
-		<Row ParameterId="StartPosition" ConfigurationGroup="Game" ConfigurationId="RULESET" Operator="NotEquals" ConfigurationValue="RULESET_SCENARIO_PERSIA"/>
+		<!-- Hide these parameters from the scenario setup screen -->
+		<Row ParameterId="StartPosition" ConfigurationGroup="Game" ConfigurationId="RULESET" Operator="NotEquals" ConfigurationValue="RULESET_MC6_SCENARIO_PERSIA"/>
+		<Row ParameterId="VICTORY_TECHNOLOGY" ConfigurationGroup="Game" ConfigurationId="RULESET" Operator="NotEquals" ConfigurationValue="RULESET_MC6_SCENARIO_PERSIA" />
 	</ParameterDependencies>
+	<ConfigurationUpdates>
+		<!-- Override default parameter values -->
+		<Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_MC6_CIVREV" TargetGroup="Game" TargetId="RULESET_MC6_SCENARIO_PERSIA" TargetValue="0" Hash="0" Static="1" />
+	</ConfigurationUpdates>
 	<MapDomainOverrides>
-		<Row Map="{92ea96c4-bbdd-4926-af62-a688aa5b9e1a}Scenarios/Sumeria/Map/Sumeria.Civ6Map" ParameterId="MapSize" Domain="{92ea96c4-bbdd-4926-af62-a688aa5b9e1a}Scenarios/Persia/Map/Persia.Civ6Map"/>
+		<Row Map="{fac012e6-9fea-449c-b502-3dd09f1094f0}Scenarios/Persia/Map/Persia.Civ6Map" ParameterId="MapSize" Domain="{92ea96c4-bbdd-4926-af62-a688aa5b9e1a}Scenarios/Persia/Map/Persia.Civ6Map"/>
 	</MapDomainOverrides>
 	<MapSizes>
-		<Row Domain="{92ea96c4-bbdd-4926-af62-a688aa5b9e1a}Scenarios/Sumeria/Map/Sumeria.Civ6Map" MapSizeType="MAPSIZE_TINY" Name="LOC_MAPSIZE_TINY_NAME" Description="LOC_MAPSIZE_TINY_DESCRIPTION" MinPlayers="5" MaxPlayers="5" DefaultPlayers="5" MinCityStates="0" MaxCityStates="3" DefaultCityStates="0" SortIndex="10"/>
+		<Row Domain="{fac012e6-9fea-449c-b502-3dd09f1094f0}Scenarios/Persia/Map/Persia.Civ6Map" MapSizeType="MAPSIZE_TINY" Name="LOC_MAPSIZE_TINY_NAME" Description="LOC_MAPSIZE_TINY_DESCRIPTION" MinPlayers="6" MaxPlayers="6" DefaultPlayers="6" MinCityStates="0" MaxCityStates="3" DefaultCityStates="0" SortIndex="10"/>
 	</MapSizes>
 </GameInfo>
