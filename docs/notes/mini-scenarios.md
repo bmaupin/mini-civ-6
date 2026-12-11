@@ -51,6 +51,19 @@ python -m pip install --upgrade pip
 python -m pip install ipykernel pandas numpy matplotlib opencv-python basemap scikit-learn
 ```
 
+#### Add the scenario
+
+1. Create the map
+   - Make sure it has a unique UUID
+1. Create a new directory in `src/Scenarios`
+1. Create Config.xml
+   - Add civs
+     - Copy from players.xml or DLC
+   - Update civ/leader names if custom
+   - Update the map entry UUIDs
+     - 👉 These should be the UUID of the mod, not the map
+   - Set the map number of players
+
 ## Map size
 
 #### Idea

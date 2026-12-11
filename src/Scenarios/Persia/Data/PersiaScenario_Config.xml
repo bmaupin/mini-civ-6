@@ -153,12 +153,12 @@
 	</ParameterDependencies>
 	<ConfigurationUpdates>
 		<!-- Override default parameter values -->
-		<Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_MC6_CIVREV" TargetGroup="Game" TargetId="RULESET_MC6_SCENARIO_PERSIA" TargetValue="0" Hash="0" Static="1" />
+		<Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_MC6_SCENARIO_PERSIA" TargetGroup="Game" TargetId="VICTORY_TECHNOLOGY" TargetValue="0" Hash="0" Static="1" />
 	</ConfigurationUpdates>
 	<MapDomainOverrides>
-		<Row Map="{fac012e6-9fea-449c-b502-3dd09f1094f0}Scenarios/Persia/Map/Persia.Civ6Map" ParameterId="MapSize" Domain="{92ea96c4-bbdd-4926-af62-a688aa5b9e1a}Scenarios/Persia/Map/Persia.Civ6Map"/>
+		<Row Map="{92ea96c4-bbdd-4926-af62-a688aa5b9e1a}Scenarios/Persia/Map/Persia.Civ6Map" ParameterId="MapSize" Domain="{92ea96c4-bbdd-4926-af62-a688aa5b9e1a}Scenarios/Persia/Map/Persia.Civ6Map"/>
 	</MapDomainOverrides>
 	<MapSizes>
-		<Row Domain="{fac012e6-9fea-449c-b502-3dd09f1094f0}Scenarios/Persia/Map/Persia.Civ6Map" MapSizeType="MAPSIZE_TINY" Name="LOC_MAPSIZE_TINY_NAME" Description="LOC_MAPSIZE_TINY_DESCRIPTION" MinPlayers="6" MaxPlayers="6" DefaultPlayers="6" MinCityStates="0" MaxCityStates="3" DefaultCityStates="0" SortIndex="10"/>
+		<Row Domain="{92ea96c4-bbdd-4926-af62-a688aa5b9e1a}Scenarios/Persia/Map/Persia.Civ6Map" MapSizeType="MAPSIZE_TINY" Name="LOC_MAPSIZE_TINY_NAME" Description="LOC_MAPSIZE_TINY_DESCRIPTION" MinPlayers="6" MaxPlayers="6" DefaultPlayers="6" MinCityStates="0" MaxCityStates="3" DefaultCityStates="0" SortIndex="10"/>
 	</MapSizes>
 </GameInfo>
