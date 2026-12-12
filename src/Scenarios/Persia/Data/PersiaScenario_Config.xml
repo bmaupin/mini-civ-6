@@ -148,6 +148,7 @@
 	</Parameters>
 	<ParameterDependencies>
 		<!-- Hide these parameters from the scenario setup screen -->
+		<Row ParameterId="MiniCivVi_NoMilitary" ConfigurationGroup="Game" ConfigurationId="RULESET" Operator="NotEquals" ConfigurationValue="RULESET_MC6_SCENARIO_PERSIA" />
 		<Row ParameterId="StartPosition" ConfigurationGroup="Game" ConfigurationId="RULESET" Operator="NotEquals" ConfigurationValue="RULESET_MC6_SCENARIO_PERSIA"/>
 		<Row ParameterId="VICTORY_TECHNOLOGY" ConfigurationGroup="Game" ConfigurationId="RULESET" Operator="NotEquals" ConfigurationValue="RULESET_MC6_SCENARIO_PERSIA" />
 	</ParameterDependencies>
