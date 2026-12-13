@@ -7,6 +7,6 @@
         <Row Tag="LOC_MC6_LEADER_AMYTIS_NAME"><Text>Amytis</Text></Row>
 
         <Row Tag="LOC_MC6_PERSIASCENARIO_MAP_NAME"><Text>Persia</Text></Row>
-        <Row Tag="LOC_MC6_PERSIA_SCENARIO_NAME"><Text>Persia</Text></Row>
+        <Row Tag="LOC_MC6_PERSIA_SCENARIO_NAME"><Text>Achaemenid Persia</Text></Row>
     </EnglishText>
 </GameData>

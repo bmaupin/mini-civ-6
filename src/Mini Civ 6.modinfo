@@ -366,21 +366,14 @@
             </Properties>
             <Criteria>MiniCiv6_Persia_Ruleset</Criteria>
             <File>Data/CVI_BarbDiff_LOW.SQL</File>
+            <File>Data/MiniCiv6_RemoveErasAfterClassical.sql</File>
             <File>Scenarios/Persia/Data/PersiaScenario_GameplayData.xml</File>
         </UpdateDatabase>
-        <ReplaceUIScript id="MiniCiv6PersiaDisableBoostPopups">
-            <Properties>
-                <Context>InGame</Context>
-                <LoadOrder>1000001</LoadOrder>
-                <LuaContext>BoostUnlockedPopup</LuaContext>
-                <LuaReplace>UI/Replacements/BoostUnlockedPopup_Disabled.lua</LuaReplace>
-            </Properties>
-            <Criteria>MiniCivVI_Standard_Or_CivRev_Ruleset</Criteria>
-        </ReplaceUIScript>
     </InGameActions>
     <Files>
         <File>ArtDefs/Camera.artdef</File>
         <File>Data/CVI_BarbDiff_LOW.SQL</File>
+        <File>Data/MiniCiv6_RemoveErasAfterClassical.sql</File>
         <File>Data/MiniCivVI_AutomateImprovements.sql</File>
         <File>Data/MiniCivVI_CivRev.sql</File>
         <File>Data/MiniCivVI_CivRev_Config.xml</File>

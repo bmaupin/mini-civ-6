@@ -10,6 +10,7 @@
 			<ScenarioSetupPortrait>PersiaScenario_Browser_FG</ScenarioSetupPortrait>
 			<ScenarioSetupPortraitBackground>LEADER_PERSIA_BACKGROUND</ScenarioSetupPortraitBackground> -->
 			<IsScenario>1</IsScenario>
+			<MaxTurns>200</MaxTurns>
 			<SupportsMultiPlayer>0</SupportsMultiPlayer>
 			<SupportsHotSeat>1</SupportsHotSeat>
 			<SupportsPlayByCloud>0</SupportsPlayByCloud>
@@ -130,6 +131,7 @@
 		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" Domain="StandardEras" Value="ERA_ANCIENT"/>
 		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" Domain="StandardGameSpeeds" Value="GAMESPEED_QUICK"/>
 		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" Domain="StandardGameSpeeds" Value="GAMESPEED_ONLINE"/>
+		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" Domain="StandardGameSpeeds" Value="GAMESPEED_STANDARD"/>
 		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" Domain="StandardMapSizes" Value="MAPSIZE_TINY"/>
 	</RulesetSupportedValues>
 	<DomainValues>
