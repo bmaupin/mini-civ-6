@@ -10,6 +10,7 @@
 			<ScenarioSetupPortrait>PersiaScenario_Browser_FG</ScenarioSetupPortrait>
 			<ScenarioSetupPortraitBackground>LEADER_PERSIA_BACKGROUND</ScenarioSetupPortraitBackground> -->
 			<IsScenario>1</IsScenario>
+			<!-- TODO: Adjust or change to "By game speed?" -->
 			<MaxTurns>200</MaxTurns>
 			<SupportsMultiPlayer>0</SupportsMultiPlayer>
 			<SupportsHotSeat>1</SupportsHotSeat>
@@ -129,9 +130,12 @@
 	</RulesetDomainOverrides>
 	<RulesetSupportedValues>
 		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" Domain="StandardEras" Value="ERA_ANCIENT"/>
-		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" Domain="StandardGameSpeeds" Value="GAMESPEED_QUICK"/>
-		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" Domain="StandardGameSpeeds" Value="GAMESPEED_ONLINE"/>
+		<!-- TODO: Limit game speeds? With limited tech tree, online, quick and even standard feel too fast -->
+		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" Domain="StandardGameSpeeds" Value="GAMESPEED_MARATHON"/>
+		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" Domain="StandardGameSpeeds" Value="GAMESPEED_EPIC"/>
 		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" Domain="StandardGameSpeeds" Value="GAMESPEED_STANDARD"/>
+		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" Domain="StandardGameSpeeds" Value="GAMESPEED_ONLINE"/>
+		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" Domain="StandardGameSpeeds" Value="GAMESPEED_QUICK"/>
 		<Row Ruleset="RULESET_MC6_SCENARIO_PERSIA" Domain="StandardMapSizes" Value="MAPSIZE_TINY"/>
 	</RulesetSupportedValues>
 	<DomainValues>
@@ -141,8 +145,11 @@
 		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_AutomateImprovements" Name="LOC_MC6_AUTO_IMPROVEMENTS" Description="LOC_MC6_AUTO_IMPROVEMENTS_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_AUTO_IMPROVEMENTS" GroupId="AdvancedOptions" SortIndex="9210" />
 		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoAmenities" Name="LOC_MC6_NO_AMENITIES" Description="LOC_MC6_NO_AMENITIES_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_AMENITIES" GroupId="AdvancedOptions" SortIndex="9210" />
 		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoBuilders" Name="LOC_MC6_NO_BUILDERS" Description="LOC_MC6_NO_BUILDERS_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_BUILDERS" GroupId="AdvancedOptions" SortIndex="9210" />
+		<!-- TODO: does this have any impact if there are no spies? Maybe we should not disable and hide it-->
 		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoEspionage" Name="LOC_MC6_NO_ESPIONAGE" Description="LOC_MC6_NO_ESPIONAGE_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_ESPIONAGE" GroupId="AdvancedOptions" SortIndex="9210" />
+		<!-- TODO: disable by default? -->
 		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoGreatPeople" Name="LOC_MC6_NO_GREAT_PEOPLE" Description="LOC_MC6_NO_GREAT_PEOPLE_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_GREAT_PEOPLE" GroupId="AdvancedOptions" SortIndex="9210" />
+		<!-- TODO: disable by default? -->
 		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoPolicies" Name="LOC_MC6_NO_POLICIES" Description="LOC_MC6_NO_POLICIES_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_POLICIES" GroupId="AdvancedOptions" SortIndex="9210" />
 		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoReligion" Name="LOC_MC6_NO_RELIGION" Description="LOC_MC6_NO_RELIGION_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_RELIGION" GroupId="AdvancedOptions" SortIndex="9210" />
 		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_RemoveDistricts" Name="LOC_MC6_REMOVE_DISTRICTS" Description="LOC_MC6_REMOVE_DISTRICTS_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_REMOVE_DISTRICTS" GroupId="AdvancedOptions" SortIndex="9210" />
@@ -164,4 +171,25 @@
 	<MapSizes>
 		<Row Domain="{92ea96c4-bbdd-4926-af62-a688aa5b9e1a}Scenarios/Persia/Map/Persia.Civ6Map" MapSizeType="MAPSIZE_TINY" Name="LOC_MAPSIZE_TINY_NAME" Description="LOC_MAPSIZE_TINY_DESCRIPTION" MinPlayers="6" MaxPlayers="6" DefaultPlayers="6" MinCityStates="0" MaxCityStates="3" DefaultCityStates="0" SortIndex="10"/>
 	</MapSizes>
+	<!-- TODO: Move MapLeaders and MapStartPositions here and out of map -->
+	<!-- <MapLeaders>
+		<Row Map="../../Assets/Maps/EarthMaps/TSLWorldMapHuge.Civ6Map" LeaderType="LEADER_ALEXANDER"/>
+		<Row Map="{4873eb62-8ccc-4574-b784-dda455e74e68}Maps/EarthMaps/TSLWorldMapHuge_XP2.Civ6Map" LeaderType="LEADER_ALEXANDER"/>
+		<Row Map="../../Assets/Maps/EarthMaps/TSLMediterraneanLarge.Civ6Map" LeaderType="LEADER_ALEXANDER"/>
+		<Row Map="{4873eb62-8ccc-4574-b784-dda455e74e68}Maps/EarthMaps/TSLMediterraneanLarge_XP2.Civ6Map" LeaderType="LEADER_ALEXANDER"/>
+		<Row Map="../../Assets/Maps/EarthMaps/TSLWorldMapHuge.Civ6Map" LeaderType="LEADER_CYRUS"/>
+		<Row Map="{4873eb62-8ccc-4574-b784-dda455e74e68}Maps/EarthMaps/TSLWorldMapHuge_XP2.Civ6Map" LeaderType="LEADER_CYRUS"/>
+		<Row Map="../../Assets/Maps/EarthMaps/TSLMediterraneanLarge.Civ6Map" LeaderType="LEADER_CYRUS"/>
+		<Row Map="{4873eb62-8ccc-4574-b784-dda455e74e68}Maps/EarthMaps/TSLMediterraneanLarge_XP2.Civ6Map" LeaderType="LEADER_CYRUS"/>
+	</MapLeaders>
+	<MapStartPositions>
+		<Row Map="../../Assets/Maps/EarthMaps/TSLWorldMapHuge.Civ6Map" Plot="5920" Type="LEADER" Value="LEADER_ALEXANDER"/>
+		<Row Map="{4873eb62-8ccc-4574-b784-dda455e74e68}Maps/EarthMaps/TSLWorldMapHuge_XP2.Civ6Map" Plot="5920" Type="LEADER" Value="LEADER_ALEXANDER"/>
+		<Row Map="../../Assets/Maps/EarthMaps/TSLMediterraneanLarge.Civ6Map" Plot="3033" Type="LEADER" Value="LEADER_ALEXANDER"/>
+		<Row Map="{4873eb62-8ccc-4574-b784-dda455e74e68}Maps/EarthMaps/TSLMediterraneanLarge_XP2.Civ6Map" Plot="3033" Type="LEADER" Value="LEADER_ALEXANDER"/>
+		<Row Map="../../Assets/Maps/EarthMaps/TSLWorldMapHuge.Civ6Map" Plot="5280" Type="LEADER" Value="LEADER_CYRUS"/>
+		<Row Map="{4873eb62-8ccc-4574-b784-dda455e74e68}Maps/EarthMaps/TSLWorldMapHuge_XP2.Civ6Map" Plot="5280" Type="LEADER" Value="LEADER_CYRUS"/>
+		<Row Map="../../Assets/Maps/EarthMaps/TSLMediterraneanLarge.Civ6Map" Plot="2300" Type="LEADER" Value="LEADER_CYRUS"/>
+		<Row Map="{4873eb62-8ccc-4574-b784-dda455e74e68}Maps/EarthMaps/TSLMediterraneanLarge_XP2.Civ6Map" Plot="2300" Type="LEADER" Value="LEADER_CYRUS"/>
+	</MapStartPositions> -->
 </GameInfo>
