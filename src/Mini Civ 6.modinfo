@@ -21,9 +21,9 @@
         <Criteria id="MiniCivVI_Standard_Ruleset">
             <RuleSetInUse>RULESET_STANDARD,RULESET_EXPANSION_1,RULESET_EXPANSION_2</RuleSetInUse>
         </Criteria>
-        <Criteria id="MiniCivVI_Standard_Or_CivRev_Ruleset">
+        <!-- <Criteria id="MiniCivVI_Standard_Or_CivRev_Ruleset">
             <RuleSetInUse>RULESET_MC6_CIVREV,RULESET_STANDARD,RULESET_EXPANSION_1,RULESET_EXPANSION_2</RuleSetInUse>
-        </Criteria>
+        </Criteria> -->
         <Criteria id="MiniCivVI_Automate_Improvements">
             <ConfigurationValueMatches>
                 <Group>Game</Group>
@@ -101,22 +101,22 @@
         </Criteria>
 
         <!-- Persia scenario -->
-        <Criteria id="MiniCiv6_Persia_Prereqs">
+        <!-- <Criteria id="MiniCiv6_Persia_Prereqs">
             <ModIsEnabled>82AE6F24-930F-4640-833C-FCDFD4845757</ModIsEnabled>
             <ModIsEnabled>8424840C-92EF-4426-A9B4-B4E0CB818049</ModIsEnabled>
             <ModIsEnabled>E2749E9A-8056-45CD-901B-C368C8E83DEB</ModIsEnabled>
         </Criteria>
         <Criteria id="MiniCiv6_Persia_Ruleset">
             <RuleSetInUse>RULESET_MC6_SCENARIO_PERSIA</RuleSetInUse>
-        </Criteria>
+        </Criteria> -->
 
         <!-- Sumeria scenario -->
-        <Criteria id="MiniCiv6_Sumeria_Ruleset">
+        <!-- <Criteria id="MiniCiv6_Sumeria_Ruleset">
             <RuleSetInUse>RULESET_MC6_SCENARIO_SUMERIA</RuleSetInUse>
-        </Criteria>
+        </Criteria> -->
 
         <!-- CivRev -->
-        <Criteria id="MiniCivVI_CivRev_Ruleset">
+        <!-- <Criteria id="MiniCivVI_CivRev_Ruleset">
             <RuleSetInUse>RULESET_MC6_CIVREV</RuleSetInUse>
         </Criteria>
         <Criteria id="MiniCiv6_Economic_Victory">
@@ -125,7 +125,7 @@
                 <ConfigurationId>VICTORY_CIVREV_ECONOMIC</ConfigurationId>
                 <Value>1</Value>
             </ConfigurationValueMatches>
-        </Criteria>
+        </Criteria> -->
     </ActionCriteria>
     <!-- This is where anything modifying data under Assets/Configuration/ goes -->
     <FrontEndActions>
@@ -142,7 +142,7 @@
         </UpdateText>
 
         <!-- Persia scenario -->
-        <AddMap id="MiniCiv6PersiaScenarioMap">
+        <!-- <AddMap id="MiniCiv6PersiaScenarioMap">
             <Properties>
                 <Group>PersiaScenario_Maps</Group>
                 <Name>LOC_MC6_PERSIASCENARIO_MAP_NAME</Name>
@@ -157,7 +157,7 @@
         <UpdateDatabase id="MiniCiv6PersiaScenarioSettings">
             <Criteria>MiniCiv6_Persia_Prereqs</Criteria>
             <File>Scenarios/Persia/Data/PersiaScenario_Config.xml</File>
-        </UpdateDatabase>
+        </UpdateDatabase> -->
 
         <!-- Sumeria scenario -->
         <!-- <AddMap id="MiniCiv6SumeriaScenarioMap">
@@ -325,32 +325,32 @@
 
         <!-- Persia scenario -->
         <!-- This is needed to actually pull in DLC assets for scenarios -->
-        <None id="PersiaScenarioIncludes" criteria="MiniCiv6_Persia_Ruleset">
+        <!-- <None id="PersiaScenarioIncludes" criteria="MiniCiv6_Persia_Ruleset"> -->
             <!-- Needed for Babylon civ -->
-            <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonGameplay" required="1" />
-            <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonArt" required="1" />
-            <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonAudio" required="1" />
-            <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonARX" required="1" />
-            <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonColors" required="1" />
-            <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonIcons" required="1" />
-            <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonText" required="1" />
+            <!-- <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonGameplay" required="1" /> -->
+            <!-- <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonArt" required="1" /> -->
+            <!-- <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonAudio" required="1" /> -->
+            <!-- <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonARX" required="1" /> -->
+            <!-- <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonColors" required="1" /> -->
+            <!-- <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonIcons" required="1" /> -->
+            <!-- <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonText" required="1" /> -->
             <!-- Needed for Persia and Macedon civs -->
-            <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaGameplay" required="1" />
-            <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaArt" required="1" />
-            <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaAudio" required="1" />
-            <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaARX" required="1" />
-            <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaColors" required="1" />
-            <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaGameplayIcons" required="1" />
-            <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaText" required="1" />
+            <!-- <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaGameplay" required="1" /> -->
+            <!-- <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaArt" required="1" /> -->
+            <!-- <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaAudio" required="1" /> -->
+            <!-- <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaARX" required="1" /> -->
+            <!-- <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaColors" required="1" /> -->
+            <!-- <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaGameplayIcons" required="1" /> -->
+            <!-- <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaText" required="1" /> -->
             <!-- Needed for Ramses leader -->
-            <Include mod_id="82AE6F24-930F-4640-833C-FCDFD4845757" action_id="RulersOfTheSaharaGameplay" required="1" />
-            <Include mod_id="82AE6F24-930F-4640-833C-FCDFD4845757" action_id="RulersOfTheSaharaArt" required="1" />
-            <Include mod_id="82AE6F24-930F-4640-833C-FCDFD4845757" action_id="RulersOfTheSaharaAudio" required="1" />
-            <Include mod_id="82AE6F24-930F-4640-833C-FCDFD4845757" action_id="RulersOfTheSaharaColors" required="1" />
-            <Include mod_id="82AE6F24-930F-4640-833C-FCDFD4845757" action_id="RulersOfTheSaharaIcons" required="1" />
-            <Include mod_id="82AE6F24-930F-4640-833C-FCDFD4845757" action_id="RulersOfTheSaharaText" required="1" />
-        </None>
-        <UpdateText id="MiniCiv6PersiaScenarioText">
+            <!-- <Include mod_id="82AE6F24-930F-4640-833C-FCDFD4845757" action_id="RulersOfTheSaharaGameplay" required="1" /> -->
+            <!-- <Include mod_id="82AE6F24-930F-4640-833C-FCDFD4845757" action_id="RulersOfTheSaharaArt" required="1" /> -->
+            <!-- <Include mod_id="82AE6F24-930F-4640-833C-FCDFD4845757" action_id="RulersOfTheSaharaAudio" required="1" /> -->
+            <!-- <Include mod_id="82AE6F24-930F-4640-833C-FCDFD4845757" action_id="RulersOfTheSaharaColors" required="1" /> -->
+            <!-- <Include mod_id="82AE6F24-930F-4640-833C-FCDFD4845757" action_id="RulersOfTheSaharaIcons" required="1" /> -->
+            <!-- <Include mod_id="82AE6F24-930F-4640-833C-FCDFD4845757" action_id="RulersOfTheSaharaText" required="1" /> -->
+        <!-- </None> -->
+        <!-- <UpdateText id="MiniCiv6PersiaScenarioText">
             <Criteria>MiniCiv6_Persia_Ruleset</Criteria>
             <File>Scenarios/Persia/Text/en_US/PersiaScenario_Text.xml</File>
             <File>Scenarios/Persia/Text/PersiaScenario_Text.sql</File>
@@ -363,38 +363,38 @@
             <File>Data/CVI_BarbDiff_LOW.SQL</File>
             <File>Scenarios/Common/Data/MiniCiv6_RemoveErasAfterClassical.sql</File>
             <File>Scenarios/Persia/Data/PersiaScenario_GameplayData.xml</File>
-        </UpdateDatabase>
+        </UpdateDatabase> -->
 
         <!-- Sumeria scenario -->
-        <None id="SumeriaScenarioIncludes" criteria="MiniCiv6_Sumeria_Ruleset">
+        <!-- <None id="SumeriaScenarioIncludes" criteria="MiniCiv6_Sumeria_Ruleset"> -->
             <!-- Needed for Babylon -->
-            <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonGameplay_XP2" required="1" />
-            <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonArt" required="1" />
-            <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonAudio" required="1" />
-            <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonARX" required="1" />
-            <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonColors" required="1" />
-            <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonIcons" required="1" />
-            <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonText" required="1" />
+            <!-- <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonGameplay_XP2" required="1" /> -->
+            <!-- <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonArt" required="1" /> -->
+            <!-- <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonAudio" required="1" /> -->
+            <!-- <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonARX" required="1" /> -->
+            <!-- <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonColors" required="1" /> -->
+            <!-- <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonIcons" required="1" /> -->
+            <!-- <Include mod_id="8424840C-92EF-4426-A9B4-B4E0CB818049" action_id="BabylonText" required="1" /> -->
             <!-- Needed for Macedonia -->
-            <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaGameplay_XP2" required="1" />
-            <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaArt" required="1" />
-            <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaAudio" required="1" />
-            <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaARX" required="1" />
-            <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaColors" required="1" />
-            <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaGameplayIcons" required="1" />
-            <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaText" required="1" />
+            <!-- <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaGameplay_XP2" required="1" /> -->
+            <!-- <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaArt" required="1" /> -->
+            <!-- <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaAudio" required="1" /> -->
+            <!-- <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaARX" required="1" /> -->
+            <!-- <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaColors" required="1" /> -->
+            <!-- <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaGameplayIcons" required="1" /> -->
+            <!-- <Include mod_id="E2749E9A-8056-45CD-901B-C368C8E83DEB" action_id="MacedoniaText" required="1" /> -->
             <!-- Georgia is bundled with Rise and Fall; this pulls in just the major civs and leaders -->
-            <Include mod_id="1B28771A-C749-434B-9053-D1380C553DE9" action_id="Expansion1_MajorContent" required="1" />
-            <Include mod_id="1B28771A-C749-434B-9053-D1380C553DE9" action_id="Expansion1_MajorArt" required="1" />
-            <Include mod_id="1B28771A-C749-434B-9053-D1380C553DE9" action_id="Expansion1_MajorAudio" required="1" />
-            <Include mod_id="1B28771A-C749-434B-9053-D1380C553DE9" action_id="Expansion1_MajorARX" required="1" />
-            <Include mod_id="1B28771A-C749-434B-9053-D1380C553DE9" action_id="Expansion1_PlayerColors" required="1" />
-            <Include mod_id="1B28771A-C749-434B-9053-D1380C553DE9" action_id="Expansion1_MajorIcons" required="1" />
-            <Include mod_id="1B28771A-C749-434B-9053-D1380C553DE9" action_id="Expansion1_MajorText" required="1" />
-        </None>
+            <!-- <Include mod_id="1B28771A-C749-434B-9053-D1380C553DE9" action_id="Expansion1_MajorContent" required="1" /> -->
+            <!-- <Include mod_id="1B28771A-C749-434B-9053-D1380C553DE9" action_id="Expansion1_MajorArt" required="1" /> -->
+            <!-- <Include mod_id="1B28771A-C749-434B-9053-D1380C553DE9" action_id="Expansion1_MajorAudio" required="1" /> -->
+            <!-- <Include mod_id="1B28771A-C749-434B-9053-D1380C553DE9" action_id="Expansion1_MajorARX" required="1" /> -->
+            <!-- <Include mod_id="1B28771A-C749-434B-9053-D1380C553DE9" action_id="Expansion1_PlayerColors" required="1" /> -->
+            <!-- <Include mod_id="1B28771A-C749-434B-9053-D1380C553DE9" action_id="Expansion1_MajorIcons" required="1" /> -->
+            <!-- <Include mod_id="1B28771A-C749-434B-9053-D1380C553DE9" action_id="Expansion1_MajorText" required="1" /> -->
+        <!-- </None> -->
 
         <!-- CivRev -->
-        <AddGameplayScripts id="MiniCiv6_Economic_Victory_Scripts">
+        <!-- <AddGameplayScripts id="MiniCiv6_Economic_Victory_Scripts">
             <Criteria>MiniCivVI_CivRev_Ruleset</Criteria>
             <File>CivRev/Scripts/MiniCiv6_CivRev_Victories.lua</File>
         </AddGameplayScripts>
@@ -427,7 +427,7 @@
         <UpdateText id="MiniCivVI_CivRev_Text">
             <Criteria>MiniCivVI_CivRev_Ruleset</Criteria>
             <File>CivRev/Text/MiniCivVI_CivRev_Text.sql</File>
-        </UpdateText>
+        </UpdateText> -->
     </InGameActions>
     <Files>
         <File>ArtDefs/Camera.artdef</File>
