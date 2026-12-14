@@ -88,6 +88,16 @@
             <Where ParameterId="Ruleset" />
             <Set DefaultValue="RULESET_STANDARD" />
         </Update>
+        <!-- TODO: Doesn't seem to work -->
+        <Update>
+            <Where ParameterId="Map" SupportsLANMultiplayer="0" />
+            <Set DefaultValue="Shuffle.lua" />
+        </Update>
+        <!-- TODO: Doesn't seem to work -->
+        <Update>
+            <Where ParameterId="GameMode_Tree_Randomizer" />
+            <Set DefaultValue="1" />
+        </Update>
     </Parameters>
     <ConfigurationUpdates>
         <Row SourceGroup="Game" SourceId="MC6_NO_BUILDERS" SourceValue="1" TargetGroup="Game" TargetId="GAMEMODE_MONOPOLIES" TargetValue="0" Hash="0" />
@@ -105,6 +115,9 @@
         <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_STANDARD" TargetGroup="Game" TargetId="MC6_NO_ESPIONAGE" TargetValue="1" Hash="0" />
         <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_EXPANSION_1" TargetGroup="Game" TargetId="MC6_NO_ESPIONAGE" TargetValue="1" Hash="0" />
         <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_EXPANSION_2" TargetGroup="Game" TargetId="MC6_NO_ESPIONAGE" TargetValue="1" Hash="0" />
+        <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_STANDARD" TargetGroup="Map" TargetId="MAP_SIZE" TargetValue="MAPSIZE_TINY" Hash="0" />
+        <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_EXPANSION_1" TargetGroup="Map" TargetId="MAP_SIZE" TargetValue="MAPSIZE_TINY" Hash="0" />
+        <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_EXPANSION_2" TargetGroup="Map" TargetId="MAP_SIZE" TargetValue="MAPSIZE_TINY" Hash="0" />
     </ConfigurationUpdates>
     <ParameterCriteria>
         <Row ParameterId="GameMode_BarbarianClans" ConfigurationGroup="Game" ConfigurationId="MC6_NO_MILITARY" Operator="NotEquals" ConfigurationValue="1" />
@@ -121,6 +134,7 @@
         <Row ParameterID="MiniCivVI_AutomateImprovements" ConfigurationGroup="Game" ConfigurationId="WORLD_BUILDER" Operator="NotEquals" ConfigurationValue="1" />
         <Row ParameterID="MiniCivVI_NoAmenities" ConfigurationGroup="Game" ConfigurationId="WORLD_BUILDER" Operator="NotEquals" ConfigurationValue="1" />
         <Row ParameterID="MiniCivVI_NoBuilders" ConfigurationGroup="Game" ConfigurationId="WORLD_BUILDER" Operator="NotEquals" ConfigurationValue="1" />
+        <Row ParameterID="MiniCivVI_NoEspionage" ConfigurationGroup="Game" ConfigurationId="WORLD_BUILDER" Operator="NotEquals" ConfigurationValue="1" />
         <Row ParameterID="MiniCivVI_NoGreatPeople" ConfigurationGroup="Game" ConfigurationId="WORLD_BUILDER" Operator="NotEquals" ConfigurationValue="1" />
         <Row ParameterID="MiniCivVI_NoPolicies" ConfigurationGroup="Game" ConfigurationId="WORLD_BUILDER" Operator="NotEquals" ConfigurationValue="1" />
         <Row ParameterID="MiniCivVi_NoMilitary" ConfigurationGroup="Game" ConfigurationId="WORLD_BUILDER" Operator="NotEquals" ConfigurationValue="1" />

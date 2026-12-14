@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<GameData>
+    <EnglishText>
+        <Row Tag="LOC_MC6_CITY_NAME_AKKAD"><Text>Akkad</Text></Row>
+        <Row Tag="LOC_MC6_CITY_NAME_MARI"><Text>Mari</Text></Row>
+        <Row Tag="LOC_MC6_CITY_NAME_ESHNUNNA"><Text>Eshnunna</Text></Row>
+        <Row Tag="LOC_MC6_CITY_NAME_SUSA"><Text>Susa</Text></Row>
+        <Row Tag="LOC_MC6_CITY_NAME_NAGAR"><Text>Nagar</Text></Row>
+        <Row Tag="LOC_MC6_CITY_NAME_ASHUR"><Text>Ashur</Text></Row>
+        <Row Tag="LOC_MC6_CITY_NAME_NINEVEH"><Text>Nineveh</Text></Row>
+        <Row Tag="LOC_MC6_CITY_NAME_TUTTUL"><Text>Tuttul</Text></Row>
+        <Row Tag="LOC_MC6_CITY_NAME_TUTUB"><Text>Tutub</Text></Row>
+        <Row Tag="LOC_MC6_CITY_NAME_RAPIQUM"><Text>Rapiqum</Text></Row>
+        <Row Tag="LOC_MC6_CITY_NAME_KARKAR"><Text>Karkar</Text></Row>
+        <Row Tag="LOC_MC6_CITY_NAME_MALGIUM"><Text>Malgium</Text></Row>
+        <Row Tag="LOC_MC6_CITY_NAME_NERIBTUM"><Text>Neribtum</Text></Row>
+        <Row Tag="LOC_MC6_CITY_NAME_HARADUM"><Text>Haradum</Text></Row>
+        <Row Tag="LOC_MC6_CITY_NAME_TERQA"><Text>Terqa</Text></Row>
+    </EnglishText>
+</GameData>

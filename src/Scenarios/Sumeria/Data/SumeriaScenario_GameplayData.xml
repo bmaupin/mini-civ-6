@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameInfo>
+    <CityNames>
+        <Delete CivilizationType="CIVILIZATION_BABYLON_STK"/>
+        <Row CivilizationType="CIVILIZATION_BABYLON_STK" CityName="LOC_MC6_CITY_NAME_AKKAD"/>
+        <Row CivilizationType="CIVILIZATION_BABYLON_STK" CityName="LOC_MC6_CITY_NAME_MARI"/>
+        <Row CivilizationType="CIVILIZATION_BABYLON_STK" CityName="LOC_MC6_CITY_NAME_ESHNUNNA"/>
+        <Row CivilizationType="CIVILIZATION_BABYLON_STK" CityName="LOC_MC6_CITY_NAME_SUSA"/>
+        <Row CivilizationType="CIVILIZATION_BABYLON_STK" CityName="LOC_MC6_CITY_NAME_NAGAR"/>
+        <Row CivilizationType="CIVILIZATION_BABYLON_STK" CityName="LOC_MC6_CITY_NAME_ASHUR"/>
+        <Row CivilizationType="CIVILIZATION_BABYLON_STK" CityName="LOC_MC6_CITY_NAME_NINEVEH"/>
+        <Row CivilizationType="CIVILIZATION_BABYLON_STK" CityName="LOC_MC6_CITY_NAME_TUTTUL"/>
+        <Row CivilizationType="CIVILIZATION_BABYLON_STK" CityName="LOC_MC6_CITY_NAME_TUTUB"/>
+        <Row CivilizationType="CIVILIZATION_BABYLON_STK" CityName="LOC_MC6_CITY_NAME_RAPIQUM"/>
+        <Row CivilizationType="CIVILIZATION_BABYLON_STK" CityName="LOC_MC6_CITY_NAME_KARKAR"/>
+        <Row CivilizationType="CIVILIZATION_BABYLON_STK" CityName="LOC_MC6_CITY_NAME_MALGIUM"/>
+        <Row CivilizationType="CIVILIZATION_BABYLON_STK" CityName="LOC_MC6_CITY_NAME_NERIBTUM"/>
+        <Row CivilizationType="CIVILIZATION_BABYLON_STK" CityName="LOC_MC6_CITY_NAME_HARADUM"/>
+        <Row CivilizationType="CIVILIZATION_BABYLON_STK" CityName="LOC_MC6_CITY_NAME_TERQA"/>
+    </CityNames>
+    <CivilizationLeaders>
+        <Update>
+            <Where CivilizationType="CIVILIZATION_BABYLON_STK" LeaderType="LEADER_HAMMURABI"/>
+            <Set CapitalName="LOC_MC6_CITY_NAME_AKKAD"/>
+        </Update>
+    </CivilizationLeaders>
+</GameInfo>
+
+
+

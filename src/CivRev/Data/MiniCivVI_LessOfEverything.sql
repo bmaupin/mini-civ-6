@@ -40,6 +40,24 @@ WHERE DistrictType IN (SELECT DistrictType FROM DistrictsToDisable);
 DROP TABLE IF EXISTS DistrictsToDisable;
 
 
+
+DELETE FROM Types
+WHERE Type IN (
+  SELECT Type FROM Types
+  WHERE Kind = 'KIND_GOVERNMENT'
+    AND Type NOT IN (
+      'GOVERNMENT_AUTOCRACY',
+      'GOVERNMENT_CHIEFDOM',
+      'GOVERNMENT_CLASSICAL_REPUBLIC',
+      'GOVERNMENT_COMMUNISM',
+      'GOVERNMENT_DEMOCRACY',
+      'GOVERNMENT_MONARCHY',
+      'GOVERNMENT_THEOCRACY'
+    )
+);
+
+
+
 -- Remove hidden agendas; can only be discovered with espionage and they're annoyingly random
 DELETE FROM RandomAgendas;
 
@@ -48,6 +66,10 @@ DELETE FROM RandomAgendas;
 -- Misc removals
 DELETE FROM Types
 WHERE Type IN (
+  --
+  -- Buildings
+  --
+
   --
   -- Wonders
   --
