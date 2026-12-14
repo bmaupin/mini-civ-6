@@ -1,5 +1,21 @@
 # Mini scenarios
 
+## Lessons learned, so far
+
+- Build maps from existing maps, ideally maps that come with the game
+  - Creating a map from scratch is extremely time-consuming
+- Need very small maps, otherwise a lot of time is spent fighting barbarians
+- Need slower speeds, otherwise entire tech tree is researched too soon
+- Probably need more features
+  - Policy cards
+  - Great people
+  - Amenities?
+  - Passive religion
+- Add randomised tech tree
+- Need more than just a map with true-start locations
+  - Probably need pre-built cities
+- Make lesser powers city-states instead of civs
+
 ## To do
 
 - [ ] Document scenario creation steps
@@ -215,3 +231,40 @@ Map
 > Find the appropriate starting locations for these civilisations and set them on the map
 >
 > also don't make any more changes to the Mods needed for the map. I can manage that myself
+
+> take this map: ~/.local/share/Steam/steamapps/common/Sid Meier's Civilization VI/steamassets/dlc/alexanderscenario/map/alexander.civ6map
+>
+> It's a 66x38 map of the Persian empire, with its western edge the eastern part of Greece. In the south it contains most of the Arabian peninsula. In the north it has about half the Caspian sea. The eastern edge goes to about the Western edge of the Indian subcontinent.
+>
+> Truncate all values in these tables:
+>
+> - Buildings
+> - Cities
+> - CityAttributes
+> - Districts
+> - MapAttributes
+> - MetaData
+> - PlayerAttributes
+> - Players
+> - PlotImprovements
+> - PlotOwners
+> - PlotRoutes
+> - Units
+>
+> Drop the tiles 6 wide on the right side of the map so that the new map is 60x38.
+>
+> Then take this map: ~/.local/share/Steam/steamapps/common/Sid Meier's Civilization VI/steamassets/base/assets/maps/earthmaps/mediterraneanlarge.civ6map
+>
+> It's a 96x60 map of the mediterranean. It will need to be rescaled to align its right edge. Tile 57,36 (0-based) on the Mediterranean map lines up approximately with the top-left-most tile of the Alexander map. Tile 26,10 (0-based) on the Alexander map lines up approximately with the bottom-right-most tile of the Mediterranean map.
+>
+> The bottom of the map doesn't go as far as the Alexander map, so there will be some empty tiles at the bottom of the map.
+>
+> Once the maps are aligned, starting horizontally where the maps overlap, start there, go 6 tiles horizontally to the left, and add all of those to the left edge of the Alexander map to make up for the 6 tiles removed from the Alexandar map so the final map is once again 66x38 tiles.
+>
+> note that there will be some missing tiles on the bottom of the Mediterranean map because it doesn't go as far south. for all the missing tiles, they're in the Sahara, so make them desert tiles.
+>
+> Then resize to 38x22
+>
+> Fix invalid cliffs and fix the rivers so they connect
+>
+> then save it as a new Civ6Map file in ~/.local/share/aspyr-media/Sid Meier's Civilization VI/Saves/WorldBuilder
