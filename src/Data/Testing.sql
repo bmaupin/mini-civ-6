@@ -1,0 +1,8 @@
+-- Testing: increase trade route duration between renewals
+-- -- TODO: play test first and see how much of an issue this is
+-- UPDATE GlobalParameters
+--   -- TODO: (Is this accurate?) This is ~50 turns at online speed. If later we switch to quick, that would be
+--   --       50 / 0.9 = ~56 (based on NumberOfTurnsScaled in gamespeeds.xml)
+--   -- The default value is 20
+--   SET Value = Value * 2
+--   WHERE Name = "TRADE_ROUTE_TURN_DURATION_BASE";

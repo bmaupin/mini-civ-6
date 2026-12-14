@@ -37,6 +37,17 @@ UPDATE BarbarianTribes
 SET SupportTag = 'CLASS_SIEGE'
 WHERE SupportTag = 'CLASS_BATTERING_RAM';
 
+-- TODO: Make barbarians more difficult? Now that
+-- UPDATE GlobalParameters SET Value = 25 WHERE Name = 'BARBARIAN_TECH_PERCENT';
+
+-- UPDATE BarbarianTribes SET PercentRangedUnits = PercentRangedUnits-5, RaidingBoldness = RaidingBoldness-5, CityAttackBoldness = CityAttackBoldness-10;
+-- UPDATE BarbarianTribes SET TurnsToWarriorSpawn = 13 WHERE TribeType LIKE "%NAVAL%";
+-- UPDATE BarbarianTribes SET TurnsToWarriorSpawn = 17 WHERE TribeType LIKE "%MELEE%";
+
+-- UPDATE BarbarianAttackForces SET NumMeleeUnits = NumMeleeUnits + 1 WHERE NumMeleeUnits > 1;
+-- UPDATE BarbarianAttackForces SET NumRangeUnits = NumRangeUnits + 1 WHERE NumRangeUnits > 1;
+-- UPDATE BarbarianAttackForces SET NumSiegeUnits = NumSiegeUnits + 1 WHERE NumSiegeUnits > 1;
+
 
 
 -- Give barracks the same combat experience bonus for cavalry and siege units as Stable;

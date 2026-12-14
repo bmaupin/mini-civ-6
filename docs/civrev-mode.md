@@ -38,3 +38,4 @@ Game starts zoomed in to better match CivRev zoom and allows for a much closer z
 - [ ] Automatically give great people without UI interaction
 - [ ] Add map feature labels like CivRev
 - [ ] Add city flipping mechanic
+- [ ] Merge all civics into the tech tree? ([blocked by governments](notes/civrev.md))

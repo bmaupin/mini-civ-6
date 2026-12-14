@@ -182,7 +182,7 @@
             <File>Scripts/AutomateImprovements.lua</File>
         </AddGameplayScripts>
         <AddGameplayScripts id="MiniCiv6_Economic_Victory_Scripts">
-            <Criteria>MiniCiv6_Economic_Victory</Criteria>
+            <Criteria>MiniCivVI_CivRev_Ruleset</Criteria>
             <File>Scripts/MiniCiv6_CivRev_Victories.lua</File>
         </AddGameplayScripts>
         <AddUserInterfaces id="MiniCivVICivRevUILogic">
@@ -192,6 +192,10 @@
             <Criteria>MiniCivVI_CivRev_Ruleset</Criteria>
             <File>UI/MiniCivVI_CivRev_UILogic.xml</File>
         </AddUserInterfaces>
+        <ImportFiles id="MiniCiv6_CivRev_ImportFiles">
+            <Criteria>MiniCivVI_CivRev_Ruleset</Criteria>
+            <File>UI/EndGameMenu_CivRev.lua</File>
+        </ImportFiles>
         <ReplaceUIScript id="MiniCivVIDisableBoostPopups">
             <Properties>
                 <Context>InGame</Context>
@@ -462,6 +466,7 @@
         <File>Scripts/MiniCiv6_CivRev_Victories.lua</File>
         <File>Text/en_US/MiniCivVI_ConfigText.xml</File>
         <File>Text/MiniCivVI_CivRev_Text.sql</File>
+        <File>UI/EndGameMenu_CivRev.lua</File>
         <File>UI/MiniCivVI_CivRev_UILogic.lua</File>
         <File>UI/MiniCivVI_CivRev_UILogic.xml</File>
         <File>UI/Replacements/BoostUnlockedPopup_Disabled.lua</File>

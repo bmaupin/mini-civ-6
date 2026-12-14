@@ -5,6 +5,8 @@
             <RuleSetType>RULESET_MC6_CIVREV</RuleSetType>
             <Name>LOC_MC6_CIVREV_RULESET_TITLE</Name>
             <Description>LOC_MC6_CIVREV_RULESET_DESCRIPTION</Description>
+            <VictoryDomain>MiniCivRev_Victories</VictoryDomain>
+            <!-- <GameCore>Expansion2</GameCore> -->
         </Row>
     </RuleSets>
     <!-- TODO: Add custom victories -->
@@ -13,6 +15,9 @@
     </Victories> -->
     <ConfigurationUpdates>
         <!-- Override default parameter values -->
+        <!-- Stick with normal? Techs popping too quickly in quick -->
+        <!-- <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_MC6_CIVREV" TargetGroup="Game" TargetId="GAME_SPEED_TYPE" TargetValue="GAMESPEED_QUICK" Hash="0" /> -->
+        <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_MC6_CIVREV" TargetGroup="Map" TargetId="MAP_SIZE" TargetValue="MAPSIZE_DUEL" Hash="0" />
         <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_MC6_CIVREV" TargetGroup="Game" TargetId="CITY_STATE_COUNT" TargetValue="0" Hash="0" Static="1" />
         <!-- This is needed to trigger the logic that removes city state features -->
         <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_MC6_CIVREV" TargetGroup="Game" TargetId="GAMEMODE_BARBARIAN_CLANS" TargetValue="0" Hash="0" Static="1" />
@@ -27,7 +32,7 @@
         <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_MC6_CIVREV" TargetGroup="Game" TargetId="VICTORY_SCORE" TargetValue="0" Hash="0" Static="1" />
     </ConfigurationUpdates>
     <Victories>
-        <Row Domain="StandardVictories" VictoryType="VICTORY_CIVREV_ECONOMIC" Name="LOC_VICTORY_CIVREV_ECONOMIC_NAME" Description="LOC_VICTORY_CIVREV_ECONOMIC_DESCRIPTION"/>
+        <Row Domain="MiniCivRev_Victories" VictoryType="VICTORY_CIVREV_ECONOMIC" Name="LOC_VICTORY_CIVREV_ECONOMIC_NAME" Description="LOC_VICTORY_CIVREV_ECONOMIC_DESCRIPTION"/>
     </Victories>
     <ParameterDependencies>
         <!-- These parameters are hidden altogether -->
