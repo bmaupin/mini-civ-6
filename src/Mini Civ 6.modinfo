@@ -17,9 +17,6 @@
         <Mod id="4873EB62-8CCC-4574-B784-DDA455E74E68" title="LOC_EXPANSION2_MOD_TITLE" />
     </References>
     <ActionCriteria>
-        <Criteria id="MiniCivVI_CivRev_Ruleset">
-            <RuleSetInUse>RULESET_MC6_CIVREV</RuleSetInUse>
-        </Criteria>
         <!-- This criteria only matches on standard games (with or without expansions), not scenarios, etc. -->
         <Criteria id="MiniCivVI_Standard_Ruleset">
             <RuleSetInUse>RULESET_STANDARD,RULESET_EXPANSION_1,RULESET_EXPANSION_2</RuleSetInUse>
@@ -31,13 +28,6 @@
             <ConfigurationValueMatches>
                 <Group>Game</Group>
                 <ConfigurationId>MC6_AUTO_IMPROVEMENTS</ConfigurationId>
-                <Value>1</Value>
-            </ConfigurationValueMatches>
-        </Criteria>
-        <Criteria id="MiniCiv6_Economic_Victory">
-            <ConfigurationValueMatches>
-                <Group>Game</Group>
-                <ConfigurationId>VICTORY_CIVREV_ECONOMIC</ConfigurationId>
                 <Value>1</Value>
             </ConfigurationValueMatches>
         </Criteria>
@@ -124,12 +114,24 @@
         <Criteria id="MiniCiv6_Sumeria_Ruleset">
             <RuleSetInUse>RULESET_MC6_SCENARIO_SUMERIA</RuleSetInUse>
         </Criteria>
+
+        <!-- CivRev -->
+        <Criteria id="MiniCivVI_CivRev_Ruleset">
+            <RuleSetInUse>RULESET_MC6_CIVREV</RuleSetInUse>
+        </Criteria>
+        <Criteria id="MiniCiv6_Economic_Victory">
+            <ConfigurationValueMatches>
+                <Group>Game</Group>
+                <ConfigurationId>VICTORY_CIVREV_ECONOMIC</ConfigurationId>
+                <Value>1</Value>
+            </ConfigurationValueMatches>
+        </Criteria>
     </ActionCriteria>
     <!-- This is where anything modifying data under Assets/Configuration/ goes -->
     <FrontEndActions>
         <UpdateDatabase id="MiniCivVISettings">
             <File>Data/MiniCivVI_Config.xml</File>
-            <File>Data/MiniCivVI_CivRev_Config.xml</File>
+            <File>CivRev/Data/MiniCivVI_CivRev_Config.xml</File>
         </UpdateDatabase>
         <UpdateDatabase id="MiniCivVIConfigFrontendHacks">
             <Criteria>MiniCivVI_Automate_Improvements</Criteria>
@@ -181,21 +183,6 @@
             <Criteria>MiniCivVI_Automate_Improvements</Criteria>
             <File>Scripts/AutomateImprovements.lua</File>
         </AddGameplayScripts>
-        <AddGameplayScripts id="MiniCiv6_Economic_Victory_Scripts">
-            <Criteria>MiniCivVI_CivRev_Ruleset</Criteria>
-            <File>Scripts/MiniCiv6_CivRev_Victories.lua</File>
-        </AddGameplayScripts>
-        <AddUserInterfaces id="MiniCivVICivRevUILogic">
-            <Properties>
-                <Context>InGame</Context>
-            </Properties>
-            <Criteria>MiniCivVI_CivRev_Ruleset</Criteria>
-            <File>UI/MiniCivVI_CivRev_UILogic.xml</File>
-        </AddUserInterfaces>
-        <ImportFiles id="MiniCiv6_CivRev_ImportFiles">
-            <Criteria>MiniCivVI_CivRev_Ruleset</Criteria>
-            <File>UI/EndGameMenu_CivRev.lua</File>
-        </ImportFiles>
         <ReplaceUIScript id="MiniCivVIDisableBoostPopups">
             <Properties>
                 <Context>InGame</Context>
@@ -222,13 +209,6 @@
             </Properties>
             <Criteria>MiniCivVI_No_Policies</Criteria>
         </ReplaceUIScript>
-        <ReplaceUIScript id="MiniCivVICivRevWorldRankings">
-            <Properties>
-                <LuaContext>WorldRankings</LuaContext>
-                <LuaReplace>UI/Replacements/WorldRankings_CivRev.lua</LuaReplace>
-            </Properties>
-            <Criteria>MiniCivVI_CivRev_Ruleset</Criteria>
-        </ReplaceUIScript>
         <UpdateArt id="MiniCivVIUpdateArt">
             <File>MiniCivVI.dep</File>
         </UpdateArt>
@@ -240,14 +220,6 @@
             <!-- TODO: test that this doesn't break anything -->
             <!-- <Criteria>MiniCivVI_Standard_Or_CivRev_Ruleset</Criteria> -->
             <File>Data/MiniCivVI_CleanupPrep.sql</File>
-        </UpdateDatabase>
-        <UpdateDatabase id="MiniCivVICivRev">
-            <Properties>
-                <LoadOrder>2000000</LoadOrder>
-            </Properties>
-            <Criteria>MiniCivVI_CivRev_Ruleset</Criteria>
-            <File>Data/MiniCivVI_LessOfEverything.sql</File>
-            <File>Data/MiniCivVI_CivRev.sql</File>
         </UpdateDatabase>
         <UpdateDatabase id="MiniCivVIAutomateImprovementsDatabase">
             <Properties>
@@ -349,10 +321,7 @@
             <Criteria>MiniCivVI_Standard_Ruleset</Criteria>
             <File>Data/MiniCivVI_ConfigIconHacks.sql</File>
         </UpdateIcons>
-        <UpdateText id="MiniCivVI_CivRev_Text">
-            <Criteria>MiniCivVI_CivRev_Ruleset</Criteria>
-            <File>Text/MiniCivVI_CivRev_Text.sql</File>
-        </UpdateText>
+
 
         <!-- Persia scenario -->
         <!-- This is needed to actually pull in DLC assets for scenarios -->
@@ -423,21 +392,62 @@
             <Include mod_id="1B28771A-C749-434B-9053-D1380C553DE9" action_id="Expansion1_MajorIcons" required="1" />
             <Include mod_id="1B28771A-C749-434B-9053-D1380C553DE9" action_id="Expansion1_MajorText" required="1" />
         </None>
+
+        <!-- CivRev -->
+        <AddGameplayScripts id="MiniCiv6_Economic_Victory_Scripts">
+            <Criteria>MiniCivVI_CivRev_Ruleset</Criteria>
+            <File>CivRev/Scripts/MiniCiv6_CivRev_Victories.lua</File>
+        </AddGameplayScripts>
+        <AddUserInterfaces id="MiniCivVICivRevUILogic">
+            <Properties>
+                <Context>InGame</Context>
+            </Properties>
+            <Criteria>MiniCivVI_CivRev_Ruleset</Criteria>
+            <File>CivRev/UI/MiniCivVI_CivRev_UILogic.xml</File>
+        </AddUserInterfaces>
+        <ImportFiles id="MiniCiv6_CivRev_ImportFiles">
+            <Criteria>MiniCivVI_CivRev_Ruleset</Criteria>
+            <File>CivRev/UI/EndGameMenu_CivRev.lua</File>
+        </ImportFiles>
+        <ReplaceUIScript id="MiniCivVICivRevWorldRankings">
+            <Properties>
+                <LuaContext>WorldRankings</LuaContext>
+                <LuaReplace>CivRev/UI/Replacements/WorldRankings_CivRev.lua</LuaReplace>
+            </Properties>
+            <Criteria>MiniCivVI_CivRev_Ruleset</Criteria>
+        </ReplaceUIScript>
+        <UpdateDatabase id="MiniCivVICivRev">
+            <Properties>
+                <LoadOrder>2000000</LoadOrder>
+            </Properties>
+            <Criteria>MiniCivVI_CivRev_Ruleset</Criteria>
+            <File>CivRev/Data/MiniCivVI_LessOfEverything.sql</File>
+            <File>CivRev/Data/MiniCivVI_CivRev.sql</File>
+        </UpdateDatabase>
+        <UpdateText id="MiniCivVI_CivRev_Text">
+            <Criteria>MiniCivVI_CivRev_Ruleset</Criteria>
+            <File>CivRev/Text/MiniCivVI_CivRev_Text.sql</File>
+        </UpdateText>
     </InGameActions>
     <Files>
         <File>ArtDefs/Camera.artdef</File>
+        <File>CivRev/Data/MiniCivVI_CivRev_Config.xml</File>
+        <File>CivRev/Data/MiniCivVI_CivRev.sql</File>
+        <File>CivRev/Data/MiniCivVI_LessOfEverything.sql</File>
+        <File>CivRev/Scripts/MiniCiv6_CivRev_Victories.lua</File>
+        <File>CivRev/Text/MiniCivVI_CivRev_Text.sql</File>
+        <File>CivRev/UI/EndGameMenu_CivRev.lua</File>
+        <File>CivRev/UI/MiniCivVI_CivRev_UILogic.lua</File>
+        <File>CivRev/UI/MiniCivVI_CivRev_UILogic.xml</File>
+        <File>CivRev/UI/Replacements/WorldRankings_CivRev.lua</File>
         <File>Data/CVI_BarbDiff_LOW.SQL</File>
-        <File>Scenarios/Common/Data/MiniCiv6_RemoveErasAfterClassical.sql</File>
         <File>Data/MiniCivVI_AutomateImprovements.sql</File>
-        <File>Data/MiniCivVI_CivRev.sql</File>
-        <File>Data/MiniCivVI_CivRev_Config.xml</File>
-        <File>Data/MiniCivVI_CleanupPrep.sql</File>
         <File>Data/MiniCivVI_Cleanup.sql</File>
+        <File>Data/MiniCivVI_CleanupPrep.sql</File>
         <File>Data/MiniCivVI_Config.xml</File>
-        <File>Data/MiniCivVI_ConfigFrontendHacks.sql</File>
         <File>Data/MiniCivVI_ConfigDataHacks.sql</File>
+        <File>Data/MiniCivVI_ConfigFrontendHacks.sql</File>
         <File>Data/MiniCivVI_ConfigIconHacks.sql</File>
-        <File>Data/MiniCivVI_LessOfEverything.sql</File>
         <File>Data/MiniCivVI_RemoveAmenities.sql</File>
         <File>Data/MiniCivVI_RemoveBuilders.sql</File>
         <File>Data/MiniCivVI_RemoveCityStates.sql</File>
@@ -449,7 +459,7 @@
         <File>Data/MiniCivVI_RemoveReligion.sql</File>
         <File>Data/MiniCivVI_SmallerMaps.sql</File>
         <File>MiniCivVI.dep</File>
-
+        <File>Scenarios/Common/Data/MiniCiv6_RemoveErasAfterClassical.sql</File>
         <File>Scenarios/Persia/Data/PersiaScenario_Config.xml</File>
         <File>Scenarios/Persia/Data/PersiaScenario_GameplayData.xml</File>
         <File>Scenarios/Persia/Map/Persia.Civ6Map</File>
@@ -457,21 +467,14 @@
         <File>Scenarios/Persia/Text/en_US/PersiaScenario_Text.xml</File>
         <File>Scenarios/Persia/Text/PersiaScenario_Text.sql</File>
         <File>Scenarios/Persia/UI/Replacements/ScenarioSetup_MiniCiv6.lua</File>
-
         <File>Scenarios/Sumeria/Data/SumeriaScenario_Config.xml</File>
         <File>Scenarios/Sumeria/Map/Sumeria.Civ6Map</File>
         <File>Scenarios/Sumeria/Text/en_US/SumeriaScenario_ConfigText.xml</File>
         <File>Scripts/AutomateImprovements.lua</File>
         <File>Scripts/Autoplay.lua</File>
-        <File>Scripts/MiniCiv6_CivRev_Victories.lua</File>
         <File>Text/en_US/MiniCivVI_ConfigText.xml</File>
-        <File>Text/MiniCivVI_CivRev_Text.sql</File>
-        <File>UI/EndGameMenu_CivRev.lua</File>
-        <File>UI/MiniCivVI_CivRev_UILogic.lua</File>
-        <File>UI/MiniCivVI_CivRev_UILogic.xml</File>
         <File>UI/Replacements/BoostUnlockedPopup_Disabled.lua</File>
         <File>UI/Replacements/GovernmentScreen_MiniCivVI.lua</File>
         <File>UI/Replacements/TechCivicCompletedPopup_MiniCivVI.lua</File>
-        <File>UI/Replacements/WorldRankings_CivRev.lua</File>
     </Files>
 </Mod>
