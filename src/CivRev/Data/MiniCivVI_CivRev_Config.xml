@@ -24,10 +24,10 @@
         <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_MC6_CIVREV" TargetGroup="Game" TargetId="MC6_AUTO_IMPROVEMENTS" TargetValue="1" Hash="0" Static="1" />
         <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_MC6_CIVREV" TargetGroup="Game" TargetId="MC6_NO_AMENITIES" TargetValue="1" Hash="0" Static="1" />
         <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_MC6_CIVREV" TargetGroup="Game" TargetId="MC6_NO_BUILDERS" TargetValue="1" Hash="0" Static="1" />
+        <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_MC6_CIVREV" TargetGroup="Game" TargetId="MC6_NO_DISTRICTS" TargetValue="1" Hash="0" Static="1" />
         <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_MC6_CIVREV" TargetGroup="Game" TargetId="MC6_NO_ESPIONAGE" TargetValue="0" Hash="0" />
         <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_MC6_CIVREV" TargetGroup="Game" TargetId="MC6_NO_POLICIES" TargetValue="1" Hash="0" Static="1" />
         <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_MC6_CIVREV" TargetGroup="Game" TargetId="MC6_NO_RELIGION" TargetValue="1" Hash="0" Static="1" />
-        <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_MC6_CIVREV" TargetGroup="Game" TargetId="MC6_REMOVE_DISTRICTS" TargetValue="1" Hash="0" Static="1" />
         <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_MC6_CIVREV" TargetGroup="Game" TargetId="VICTORY_RELIGIOUS" TargetValue="0" Hash="0" Static="1" />
         <Row SourceGroup="Game" SourceId="RULESET" SourceValue="RULESET_MC6_CIVREV" TargetGroup="Game" TargetId="VICTORY_SCORE" TargetValue="0" Hash="0" Static="1" />
     </ConfigurationUpdates>

@@ -41,16 +41,16 @@ Some new game options have been added to better facilitate quicker games:
 
 ⓘ See in-game hover text or [MiniCivVI_ConfigText.xml](src/Text/en_US/MiniCivVI_ConfigText.xml) for more information on each one
 
-- Automated Improvments
+- Automated Improvements
 - No Amenities
 - No Builders
   - This is a separate option from Automated Improvements because there may be times when it's desirable to have builders for unique improvments but automate all other improvements
+- No Districts
 - No Espionage
 - No Great People
 - No Military
 - No Policies
 - No Religion
-- Remove Most Districts
 
 #### Other small tweaks
 
