@@ -146,8 +146,8 @@
 		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoAmenities" Name="LOC_MC6_NO_AMENITIES" Description="LOC_MC6_NO_AMENITIES_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_AMENITIES" GroupId="AdvancedOptions" SortIndex="9210" />
 		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoBuilders" Name="LOC_MC6_NO_BUILDERS" Description="LOC_MC6_NO_BUILDERS_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_BUILDERS" GroupId="AdvancedOptions" SortIndex="9210" />
 		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoDistricts" Name="LOC_MC6_NO_DISTRICTS" Description="LOC_MC6_NO_DISTRICTS_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_DISTRICTS" GroupId="AdvancedOptions" SortIndex="9210" />
-		<!-- TODO: does this have any impact if there are no spies? Maybe we should not disable and hide it-->
-		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoEspionage" Name="LOC_MC6_NO_ESPIONAGE" Description="LOC_MC6_NO_ESPIONAGE_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_ESPIONAGE" GroupId="AdvancedOptions" SortIndex="9210" />
+		<!-- Disabled since spies aren't available until the Renaissance era -->
+		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoEspionage" Name="LOC_MC6_NO_ESPIONAGE" Description="LOC_MC6_NO_ESPIONAGE_DESCRIPTION" Domain="bool" DefaultValue="0" ConfigurationGroup="Game" ConfigurationId="MC6_NO_ESPIONAGE" GroupId="AdvancedOptions" SortIndex="9210" />
 		<!-- TODO: disable by default? -->
 		<Row Key1="Ruleset" Key2="RULESET_MC6_SCENARIO_PERSIA" ParameterId="MiniCivVI_NoGreatPeople" Name="LOC_MC6_NO_GREAT_PEOPLE" Description="LOC_MC6_NO_GREAT_PEOPLE_DESCRIPTION" Domain="bool" DefaultValue="1" ConfigurationGroup="Game" ConfigurationId="MC6_NO_GREAT_PEOPLE" GroupId="AdvancedOptions" SortIndex="9210" />
 		<!-- TODO: disable by default? -->
@@ -157,6 +157,7 @@
 	</Parameters>
 	<ParameterDependencies>
 		<!-- Hide these parameters from the scenario setup screen -->
+		<Row ParameterId="MiniCivVI_NoEspionage" ConfigurationGroup="Game" ConfigurationId="RULESET" Operator="NotEquals" ConfigurationValue="RULESET_MC6_SCENARIO_PERSIA" />
 		<Row ParameterId="MiniCivVi_NoMilitary" ConfigurationGroup="Game" ConfigurationId="RULESET" Operator="NotEquals" ConfigurationValue="RULESET_MC6_SCENARIO_PERSIA" />
 		<Row ParameterId="StartPosition" ConfigurationGroup="Game" ConfigurationId="RULESET" Operator="NotEquals" ConfigurationValue="RULESET_MC6_SCENARIO_PERSIA"/>
 		<Row ParameterId="VICTORY_TECHNOLOGY" ConfigurationGroup="Game" ConfigurationId="RULESET" Operator="NotEquals" ConfigurationValue="RULESET_MC6_SCENARIO_PERSIA" />
